@@ -1,0 +1,12 @@
+app/app_backup.py
+database/
+backup_before_step1/
+backup_experiments/
+Dataset/
+notebooks/
+reports/
+organize_project.py
+__pycache__/
+*.pyc
+.env
+app/database/
